@@ -82,27 +82,7 @@ flowchart LR
 3. If sensitive → UI prompts you; proxy waits for your decision.
 4. Otherwise → request is forwarded (fail-open on classifier timeout).
 
-Details: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
-
----
-
-## Demo
-<!-- https://github.com/Fx5C5C/OpenADI/assets/main/docs/demo/openadi-demo.mp4 -->
-
-> **Demo video:** Record a 30–60s walkthrough and add `docs/demo/openadi-demo.mp4`, or link a YouTube URL here.  
-> Instructions: [`docs/demo/RECORDING.md`](docs/demo/RECORDING.md)
-
----
-
-## Screenshots
-
-Real captures from the production UI (regenerate anytime with `npm run screenshots:capture` in `apps/desktop/`).
-
-<table>
-  <tr>
-    <td width="50%">
-      <img src="docs/screenshots/dashboard.png" alt="Dashboard with proxy and classifier status" />
-      <br/><sub><b>Dashboard</b> — proxy health, classifier, tracked hosts, quick actions</sub>
+Details: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)   <br/><sub><b>Dashboard</b> — proxy health, classifier, tracked hosts, quick actions</sub>
     </td>
     <td width="50%">
       <img src="docs/screenshots/interception.png" alt="Interception decision overlay" />
