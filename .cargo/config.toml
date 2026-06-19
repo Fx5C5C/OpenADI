@@ -1,0 +1,8 @@
+# llama.cpp/ggml: std::filesystem braucht mindestens macOS 10.15 als Deployment-Target.
+#
+# Wichtig: Wenn die Variable **schon** gesetzt ist (z. B. Conda: 10.13), ignoriert Cargo
+# diese [env]-Werte — dann `npm run tauri:build` nutzen (scripts/tauri-build.cjs erzwingt 11.0)
+# oder in der Shell: `export MACOSX_DEPLOYMENT_TARGET=11.0` (nach `conda activate`).
+[env]
+MACOSX_DEPLOYMENT_TARGET = "11.0"
+CMAKE_OSX_DEPLOYMENT_TARGET = "11.0"

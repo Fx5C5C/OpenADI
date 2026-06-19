@@ -1,0 +1,12 @@
+{
+  "hosts": [
+    "openai.com",
+    "api.openai.com",
+    "chat.openai.com",
+    "chatgpt.com",
+    "claude.ai",
+    "api.anthropic.com",
+    "localhost",
+    "127.0.0.1"
+  ]
+}

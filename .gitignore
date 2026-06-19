@@ -1,0 +1,28 @@
+# Build artifacts
+/target/
+**/dist/
+**/node_modules/
+
+# Runtime & local secrets (never commit)
+**/runtime/
+local/
+.env
+.env.*
+!.env.example
+*.local.txt
+hf-token*
+**/adi-ca.key.pem
+**/decisions.log.enc
+**/decision_salt.bin
+
+# Bundled model weights (downloaded at build time)
+apps/desktop/src-tauri/bundled-models/*.gguf
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Tauri generated (keep gen/schemas if needed for dev — exclude build output)
+apps/desktop/src-tauri/target/

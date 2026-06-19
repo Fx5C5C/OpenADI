@@ -1,0 +1,5 @@
+# Wird gelesen, wenn `cargo`/`tauri` aus diesem Paket starten (nicht nur aus der Workspace-Wurzel).
+# Siehe Projektroot `.cargo/config.toml` — gleiche Variablen für llama-cpp-sys / CMake.
+[env]
+MACOSX_DEPLOYMENT_TARGET = "11.0"
+CMAKE_OSX_DEPLOYMENT_TARGET = "11.0"

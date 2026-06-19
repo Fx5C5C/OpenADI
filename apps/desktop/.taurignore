@@ -1,0 +1,2 @@
+# Laufzeit-Logs unter src-tauri würden sonst bei jedem Append `tauri dev` neu bauen lassen.
+src-tauri/runtime/adi-classifier.log

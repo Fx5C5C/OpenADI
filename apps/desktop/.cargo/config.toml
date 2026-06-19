@@ -1,0 +1,4 @@
+# npm/tauri läuft oft mit CWD `apps/desktop` — eigene Kopie, damit [env] sicher greift.
+[env]
+MACOSX_DEPLOYMENT_TARGET = "11.0"
+CMAKE_OSX_DEPLOYMENT_TARGET = "11.0"
